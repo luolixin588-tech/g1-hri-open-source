@@ -1,0 +1,9 @@
+# Python deps for my_g1_audio (ROS 2 rclpy is installed with the distro)
+numpy
+requests
+langdetect
+
+# Ear node (audio_bridge_node.py) — install with: pip install -r requirements-ear.txt
+# onnxruntime
+# faster-whisper
+# opencc-python-reimplemented

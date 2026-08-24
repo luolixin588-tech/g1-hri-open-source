@@ -1,0 +1,10 @@
+{
+  "name": "no_validation",
+  "description": "Structured generation without validation retries. Single attempt.",
+  "model": "qwen2.5:14b",
+  "temperature": 0,
+  "use_json_schema": true,
+  "use_validation_retries": false,
+  "max_attempts": 1,
+  "reduced_capability_info": false
+}

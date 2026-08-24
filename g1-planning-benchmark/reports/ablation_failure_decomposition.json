@@ -1,0 +1,32 @@
+{
+  "n_invalid_or_unsuccessful": 185,
+  "n_runs": 360,
+  "counts": {
+    "capability identity error": 3,
+    "action-ID/action-name mismatch": 129,
+    "missing parameter": 0,
+    "invalid parameter": 0,
+    "wrong parameter": 27,
+    "order error": 0,
+    "extra physical action": 0,
+    "unsupported/prohibited action": 26,
+    "other": 0
+  },
+  "by_family": {
+    "P5_mixed_speech_action_sequence": {
+      "action-ID/action-name mismatch": 36,
+      "wrong parameter": 3
+    },
+    "P4_multistep_physical_sequence": {
+      "wrong parameter": 24,
+      "action-ID/action-name mismatch": 36
+    },
+    "P2_single_physical_action": {
+      "action-ID/action-name mismatch": 57,
+      "capability identity error": 3
+    },
+    "P6_unsupported_or_constrained": {
+      "unsupported/prohibited action": 26
+    }
+  }
+}

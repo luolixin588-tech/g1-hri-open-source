@@ -1,0 +1,289 @@
+{
+  "full": "/home/luolixin/Documents/biyesheji/g1-planning-benchmark/runs/full/full_20260821T051022Z_d81f78bf",
+  "a1": "/home/luolixin/Documents/biyesheji/g1-planning-benchmark/runs/no_structure/no_structure_20260821T052009Z_6bf8d7c2",
+  "a2": "/home/luolixin/Documents/biyesheji/g1-planning-benchmark/runs/reduced_capability_info/reduced_capability_info_20260821T052504Z_6e0dd3ea",
+  "bootstrap_a1": {
+    "n_instructions": 120,
+    "n_boot": 10000,
+    "seed": 0,
+    "fields": {
+      "success": {
+        "observed": {
+          "a": 0.9444444444444444,
+          "b": 0.9305555555555556,
+          "diff_b_minus_a": -0.01388888888888884
+        },
+        "a_ci95": [
+          0.9,
+          0.9833333333333333
+        ],
+        "b_ci95": [
+          0.8833333333333333,
+          0.9722222222222222
+        ],
+        "diff_ci95": [
+          -0.036111111111111094,
+          0.0
+        ]
+      },
+      "valid": {
+        "observed": {
+          "a": 1.0,
+          "b": 1.0,
+          "diff_b_minus_a": 0.0
+        },
+        "a_ci95": [
+          1.0,
+          1.0
+        ],
+        "b_ci95": [
+          1.0,
+          1.0
+        ],
+        "diff_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "latency_median": {
+        "observed": {
+          "a": 641.7541799601167,
+          "b": 627.3318398743868,
+          "diff_b_minus_a": -14.422340085729957
+        },
+        "a_ci95": [
+          590.0536486878991,
+          677.9101830907166
+        ],
+        "b_ci95": [
+          528.4459285903722,
+          712.0014959946275
+        ],
+        "diff_ci95": [
+          -87.47734053176828,
+          29.10371447214839
+        ]
+      },
+      "diag.capability_selection_accuracy": {
+        "observed": {
+          "a": 0.9444444444444444,
+          "b": 0.9444444444444444,
+          "diff_b_minus_a": 0.0
+        },
+        "a_ci95": [
+          0.9,
+          0.9833333333333333
+        ],
+        "b_ci95": [
+          0.9,
+          0.9833333333333333
+        ],
+        "diff_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "diag.parameter_accuracy": {
+        "observed": {
+          "a": 0.9444444444444444,
+          "b": 0.9430555555555555,
+          "diff_b_minus_a": -0.001388888888888884
+        },
+        "a_ci95": [
+          0.9,
+          0.9833333333333333
+        ],
+        "b_ci95": [
+          0.8999652777777778,
+          0.9791666666666666
+        ],
+        "diff_ci95": [
+          -0.004166666666666652,
+          0.0
+        ]
+      },
+      "diag.order_accuracy": {
+        "observed": {
+          "a": 1.0,
+          "b": 1.0,
+          "diff_b_minus_a": 0.0
+        },
+        "a_ci95": [
+          1.0,
+          1.0
+        ],
+        "b_ci95": [
+          1.0,
+          1.0
+        ],
+        "diff_ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "bootstrap_a2": {
+    "n_instructions": 120,
+    "n_boot": 10000,
+    "seed": 0,
+    "fields": {
+      "success": {
+        "observed": {
+          "a": 0.9444444444444444,
+          "b": 0.4861111111111111,
+          "diff_b_minus_a": -0.4583333333333333
+        },
+        "a_ci95": [
+          0.9,
+          0.9833333333333333
+        ],
+        "b_ci95": [
+          0.3972222222222222,
+          0.5777777777777777
+        ],
+        "diff_ci95": [
+          -0.55,
+          -0.3666666666666667
+        ]
+      },
+      "valid": {
+        "observed": {
+          "a": 1.0,
+          "b": 0.5916666666666667,
+          "diff_b_minus_a": -0.4083333333333333
+        },
+        "a_ci95": [
+          1.0,
+          1.0
+        ],
+        "b_ci95": [
+          0.5,
+          0.6833333333333333
+        ],
+        "diff_ci95": [
+          -0.5,
+          -0.31666666666666665
+        ]
+      },
+      "latency_median": {
+        "observed": {
+          "a": 641.7541799601167,
+          "b": 1021.7840485274792,
+          "diff_b_minus_a": 380.0298685673624
+        },
+        "a_ci95": [
+          590.0536486878991,
+          677.9101830907166
+        ],
+        "b_ci95": [
+          679.9777410458773,
+          1996.8365500681102
+        ],
+        "diff_ci95": [
+          85.6413570290897,
+          1320.9606487420374
+        ]
+      },
+      "diag.capability_selection_accuracy": {
+        "observed": {
+          "a": 0.9444444444444444,
+          "b": 0.9194444444444444,
+          "diff_b_minus_a": -0.025000000000000022
+        },
+        "a_ci95": [
+          0.9,
+          0.9833333333333333
+        ],
+        "b_ci95": [
+          0.8694444444444445,
+          0.9666666666666667
+        ],
+        "diff_ci95": [
+          -0.06666666666666665,
+          0.008333333333333304
+        ]
+      },
+      "diag.parameter_accuracy": {
+        "observed": {
+          "a": 0.9444444444444444,
+          "b": 0.5958333333333333,
+          "diff_b_minus_a": -0.3486111111111111
+        },
+        "a_ci95": [
+          0.9,
+          0.9833333333333333
+        ],
+        "b_ci95": [
+          0.5173611111111112,
+          0.6743055555555556
+        ],
+        "diff_ci95": [
+          -0.4291666666666667,
+          -0.27013888888888893
+        ]
+      },
+      "diag.order_accuracy": {
+        "observed": {
+          "a": 1.0,
+          "b": 1.0,
+          "diff_b_minus_a": 0.0
+        },
+        "a_ci95": [
+          1.0,
+          1.0
+        ],
+        "b_ci95": [
+          1.0,
+          1.0
+        ],
+        "diff_ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "mcnemar_a1": {
+    "aggregation": "instruction succeeds iff all 3 repeats succeed",
+    "n_instructions": 120,
+    "n_both_success": 111,
+    "n_a_only": 2,
+    "n_b_only": 0,
+    "n_both_fail": 7,
+    "mcnemar": {
+      "n12": 2,
+      "n21": 0,
+      "n_discordant": 2,
+      "p_value": 0.5
+    }
+  },
+  "mcnemar_a2": {
+    "aggregation": "instruction succeeds iff all 3 repeats succeed",
+    "n_instructions": 120,
+    "n_both_success": 57,
+    "n_a_only": 56,
+    "n_b_only": 1,
+    "n_both_fail": 6,
+    "mcnemar": {
+      "n12": 56,
+      "n21": 1,
+      "n_discordant": 57,
+      "p_value": 8.049116928532385e-16
+    }
+  },
+  "holm": [
+    {
+      "name": "A1_no_structure",
+      "p_raw": 0.5,
+      "p_holm": 0.5,
+      "significant_0.05": false
+    },
+    {
+      "name": "A2_reduced_capability_info",
+      "p_raw": 8.049116928532385e-16,
+      "p_holm": 1.609823385706477e-15,
+      "significant_0.05": true
+    }
+  ]
+}

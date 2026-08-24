@@ -1,0 +1,67 @@
+{
+  "run_dir": "/home/luolixin/Documents/biyesheji/g1-planning-benchmark/runs/recovery/recovery_20260821T070000Z_3b9f2763",
+  "r0_success": 0.0,
+  "r1_success": 1.0,
+  "bootstrap": {
+    "n_instructions": 20,
+    "n_boot": 10000,
+    "seed": 0,
+    "fields": {
+      "success": {
+        "observed": {
+          "a": 0.0,
+          "b": 1.0,
+          "diff_b_minus_a": 1.0
+        },
+        "a_ci95": [
+          0.0,
+          0.0
+        ],
+        "b_ci95": [
+          1.0,
+          1.0
+        ],
+        "diff_ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "latency_median": {
+        "observed": {
+          "a": 0.0,
+          "b": 787.5172069761902,
+          "diff_b_minus_a": 787.5172069761902
+        },
+        "a_ci95": [
+          0.0,
+          0.0
+        ],
+        "b_ci95": [
+          671.8698432669044,
+          1015.6546500511467
+        ],
+        "diff_ci95": [
+          671.8698432669044,
+          1015.6546500511467
+        ]
+      }
+    }
+  },
+  "mcnemar": {
+    "aggregation": "instruction succeeds iff all 3 repeats succeed",
+    "n_instructions": 20,
+    "n_both_success": 0,
+    "n_a_only": 0,
+    "n_b_only": 20,
+    "n_both_fail": 0,
+    "mcnemar": {
+      "n12": 0,
+      "n21": 20,
+      "n_discordant": 20,
+      "p_value": 1.9073486328125e-06
+    }
+  },
+  "replan_attempts_mean": 1.0,
+  "added_latency_median_ms": 840.9455558285117,
+  "added_latency_p95_ms": 1576.4581840485334
+}
